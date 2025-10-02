@@ -1,0 +1,11 @@
+{
+  "name": "cadastro-rh",
+  "version": "1.0.0",
+  "description": "replicação do aviso interno do SENAI",
+  "main": "index html",
+  "scripts": {
+    "test": "]"
+  },
+  "author": "",
+  "license": "ISC"
+}
